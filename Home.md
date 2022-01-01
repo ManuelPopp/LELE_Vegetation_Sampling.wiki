@@ -1,7 +1,7 @@
 This project is a collection of useful scripts for vegetation sampling in the LELE project.
 It comprises the following scripts:
 
- File                  	 Description                                          	 Usage                                                   	|
+| File                  	| Description                                          	| Usage                                                   	|
 |-----------------------	|------------------------------------------------------	|---------------------------------------------------------	|
 | /R/Map_GPS.R          	| Create map from collar data                          	| Terminal/RStudio; certain files/file structure required 	|
 | /R/Randomise_plots.R  	| Randomise plots                                      	| Terminal/Batch; certain files/file structure required   	|
